@@ -12,7 +12,7 @@ workflows:
     '.github/workflows/close-issues.yml':
         - 'actions/github-script@v9.0.0'
     '.github/workflows/lock.yml':
-        - 'dessant/lock-threads@v3.0.0'
+        - 'dessant/lock-threads@v6.0.2'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -41,8 +41,8 @@ dependencies:
         commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
         repo_id: 205262760
-    'dessant/lock-threads@v3.0.0':
-        ref: 'v3.0.0'
-        commit: 'sha1-e460dfeb36e731f3aeb214be6b0c9a9d9a67eda6'
+    'dessant/lock-threads@v6.0.2':
+        ref: 'v6.0.2'
+        commit: 'sha1-89ae32b08ed1a541efecbab17912962a5e38981c'
         owner_id: 7513068
         repo_id: 113918130
