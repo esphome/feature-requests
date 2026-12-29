@@ -16,8 +16,9 @@ jobs:
   lock:
     runs-on: ubuntu-latest
     steps:
-      - uses: dessant/lock-threads@v3.0.0
+      - uses: dessant/lock-threads@v6.0.2
         with:
+          process-only: "issues, prs"
           pr-inactive-days: "1"
           pr-lock-reason: ""
           exclude-any-pr-labels: keep-open
